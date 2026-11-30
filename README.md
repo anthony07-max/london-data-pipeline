@@ -11,18 +11,18 @@
 The section below is rewritten by the pipeline on every run. Times are UTC.
 
 <!-- LATEST:START -->
-_Last updated by the pipeline: **2026-11-29 15:30 UTC** · 46 runs · 2,663 half-hours of carbon data since 05 Oct 2026, 1,336 hours of air quality, 46 TfL snapshots_
+_Last updated by the pipeline: **2026-11-30 19:07 UTC** · 47 runs · 2,719 half-hours of carbon data since 05 Oct 2026, 1,364 hours of air quality, 47 TfL snapshots_
 
 | Measure | Latest | Last 7 days |
 |---|---|---|
-| Grid carbon intensity, London (gCO2/kWh) | **196** (high, 29 Nov 14:30 UTC) | mean 189.0 |
-| Cleanest / dirtiest half-hour | | 83 (Sat 28 Nov 04:30) / 283 (Mon 23 Nov 07:00) |
-| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 02:00 / 16:00 |
-| Wind / gas share of generation | | 29.1% / 40.1% |
-| NO2, central London (µg/m3) | 18.9 (29 Nov 15:00 UTC) | mean 32.7 |
-| PM2.5, central London (µg/m3) | 3.8 | mean 12.4 |
-| TfL lines with Good Service | 11 of 19 (29 Nov 15:30 UTC) | |
-| TfL disruptions at last snapshot | Circle: Part Closure, District: Part Closure, Elizabeth line: Part Closure, Hammersmith & City: Planned Closure, Liberty: Planned Closure, Metropolitan: Part Closure, Waterloo & City: Planned Closure, Windrush: Part Closure | |
+| Grid carbon intensity, London (gCO2/kWh) | **182** (high, 30 Nov 18:30 UTC) | mean 182.9 |
+| Cleanest / dirtiest half-hour | | 83 (Sat 28 Nov 04:30) / 254 (Thu 26 Nov 16:00) |
+| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 03:00 / 16:00 |
+| Wind / gas share of generation | | 32.6% / 39.9% |
+| NO2, central London (µg/m3) | 17.1 (30 Nov 19:00 UTC) | mean 31.0 |
+| PM2.5, central London (µg/m3) | 3.9 | mean 12.1 |
+| TfL lines with Good Service | 13 of 19 (30 Nov 19:07 UTC) | |
+| TfL disruptions at last snapshot | Central: Severe Delays, District: Minor Delays, Jubilee: Severe Delays, Metropolitan: Severe Delays, Mildmay: Minor Delays, Northern: Minor Delays | |
 
 <p align="center"><img src="docs/latest.png" width="90%"></p>
 <!-- LATEST:END -->
