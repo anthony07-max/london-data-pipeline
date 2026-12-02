@@ -11,18 +11,18 @@
 The section below is rewritten by the pipeline on every run. Times are UTC.
 
 <!-- LATEST:START -->
-_Last updated by the pipeline: **2026-11-30 19:07 UTC** · 47 runs · 2,719 half-hours of carbon data since 05 Oct 2026, 1,364 hours of air quality, 47 TfL snapshots_
+_Last updated by the pipeline: **2026-12-02 02:21 UTC** · 48 runs · 2,781 half-hours of carbon data since 05 Oct 2026, 1,395 hours of air quality, 48 TfL snapshots_
 
 | Measure | Latest | Last 7 days |
 |---|---|---|
-| Grid carbon intensity, London (gCO2/kWh) | **182** (high, 30 Nov 18:30 UTC) | mean 182.9 |
+| Grid carbon intensity, London (gCO2/kWh) | **146** (moderate, 02 Dec 01:30 UTC) | mean 175.3 |
 | Cleanest / dirtiest half-hour | | 83 (Sat 28 Nov 04:30) / 254 (Thu 26 Nov 16:00) |
 | Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 03:00 / 16:00 |
-| Wind / gas share of generation | | 32.6% / 39.9% |
-| NO2, central London (µg/m3) | 17.1 (30 Nov 19:00 UTC) | mean 31.0 |
-| PM2.5, central London (µg/m3) | 3.9 | mean 12.1 |
-| TfL lines with Good Service | 13 of 19 (30 Nov 19:07 UTC) | |
-| TfL disruptions at last snapshot | Central: Severe Delays, District: Minor Delays, Jubilee: Severe Delays, Metropolitan: Severe Delays, Mildmay: Minor Delays, Northern: Minor Delays | |
+| Wind / gas share of generation | | 35.4% / 36.9% |
+| NO2, central London (µg/m3) | 6.5 (02 Dec 02:00 UTC) | mean 26.8 |
+| PM2.5, central London (µg/m3) | 3.5 | mean 10.2 |
+| TfL lines with Good Service | 0 of 19 (02 Dec 02:21 UTC) | |
+| TfL disruptions at last snapshot | Bakerloo: Service Closed, Central: Service Closed, Circle: Service Closed, District: Service Closed, DLR: Service Closed, Elizabeth line: Service Closed, Hammersmith & City: Service Closed, Jubilee: Service Closed, Liberty: Service Closed, Lioness: Service Closed, Metropolitan: Service Closed, Mildmay: Service Closed, Northern: Service Closed, Piccadilly: Service Closed, Suffragette: Service Closed, Victoria: Service Closed, Waterloo & City: Service Closed, Weaver: Service Closed, Windrush: Service Closed | |
 
 <p align="center"><img src="docs/latest.png" width="90%"></p>
 <!-- LATEST:END -->

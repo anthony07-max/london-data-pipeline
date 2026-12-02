@@ -892,3 +892,22 @@ snapshot_at,line_id,line_name,mode,status_severity,status,reason
 2026-11-30T19:07:00Z,waterloo-city,Waterloo & City,tube,10,Good Service,
 2026-11-30T19:07:00Z,weaver,Weaver,overground,10,Good Service,
 2026-11-30T19:07:00Z,windrush,Windrush,overground,10,Good Service,
+2026-12-02T02:21:00Z,bakerloo,Bakerloo,tube,20,Service Closed,Bakerloo Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,central,Central,tube,20,Service Closed,Central Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,circle,Circle,tube,20,Service Closed,Circle Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,district,District,tube,20,Service Closed,District Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,dlr,DLR,dlr,20,Service Closed,Docklands Light Railway: Service will resume later this morning.
+2026-12-02T02:21:00Z,elizabeth,Elizabeth line,elizabeth-line,20,Service Closed,Service will resume later this morning.
+2026-12-02T02:21:00Z,hammersmith-city,Hammersmith & City,tube,20,Service Closed,Hammersmith and City Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,jubilee,Jubilee,tube,20,Service Closed,Jubilee Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,liberty,Liberty,overground,20,Service Closed,Liberty Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,lioness,Lioness,overground,20,Service Closed,Lioness Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,metropolitan,Metropolitan,tube,20,Service Closed,Metropolitan Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,mildmay,Mildmay,overground,20,Service Closed,Mildmay Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,northern,Northern,tube,20,Service Closed,Northern Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,piccadilly,Piccadilly,tube,20,Service Closed,Piccadilly Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,suffragette,Suffragette,overground,20,Service Closed,Suffragette Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,victoria,Victoria,tube,20,Service Closed,Victoria Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,waterloo-city,Waterloo & City,tube,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.
+2026-12-02T02:21:00Z,weaver,Weaver,overground,20,Service Closed,Weaver Line: Service will resume later this morning.
+2026-12-02T02:21:00Z,windrush,Windrush,overground,20,Service Closed,Windrush Line: Service will resume later this morning.
