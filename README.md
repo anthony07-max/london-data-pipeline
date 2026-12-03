@@ -11,18 +11,18 @@
 The section below is rewritten by the pipeline on every run. Times are UTC.
 
 <!-- LATEST:START -->
-_Last updated by the pipeline: **2026-12-02 02:21 UTC** · 48 runs · 2,781 half-hours of carbon data since 05 Oct 2026, 1,395 hours of air quality, 48 TfL snapshots_
+_Last updated by the pipeline: **2026-12-03 07:12 UTC** · 49 runs · 2,839 half-hours of carbon data since 05 Oct 2026, 1,424 hours of air quality, 49 TfL snapshots_
 
 | Measure | Latest | Last 7 days |
 |---|---|---|
-| Grid carbon intensity, London (gCO2/kWh) | **146** (moderate, 02 Dec 01:30 UTC) | mean 175.3 |
-| Cleanest / dirtiest half-hour | | 83 (Sat 28 Nov 04:30) / 254 (Thu 26 Nov 16:00) |
-| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 03:00 / 16:00 |
-| Wind / gas share of generation | | 35.4% / 36.9% |
-| NO2, central London (µg/m3) | 6.5 (02 Dec 02:00 UTC) | mean 26.8 |
-| PM2.5, central London (µg/m3) | 3.5 | mean 10.2 |
-| TfL lines with Good Service | 0 of 19 (02 Dec 02:21 UTC) | |
-| TfL disruptions at last snapshot | Bakerloo: Service Closed, Central: Service Closed, Circle: Service Closed, District: Service Closed, DLR: Service Closed, Elizabeth line: Service Closed, Hammersmith & City: Service Closed, Jubilee: Service Closed, Liberty: Service Closed, Lioness: Service Closed, Metropolitan: Service Closed, Mildmay: Service Closed, Northern: Service Closed, Piccadilly: Service Closed, Suffragette: Service Closed, Victoria: Service Closed, Waterloo & City: Service Closed, Weaver: Service Closed, Windrush: Service Closed | |
+| Grid carbon intensity, London (gCO2/kWh) | **275** (very high, 03 Dec 06:30 UTC) | mean 182.2 |
+| Cleanest / dirtiest half-hour | | 83 (Sat 28 Nov 04:30) / 289 (Wed 02 Dec 17:30) |
+| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 03:00 / 17:00 |
+| Wind / gas share of generation | | 34.0% / 38.8% |
+| NO2, central London (µg/m3) | 16.3 (03 Dec 07:00 UTC) | mean 24.7 |
+| PM2.5, central London (µg/m3) | 3.0 | mean 8.5 |
+| TfL lines with Good Service | 14 of 19 (03 Dec 07:12 UTC) | |
+| TfL disruptions at last snapshot | Elizabeth line: Part Suspended, Jubilee: Minor Delays, Northern: Minor Delays, Piccadilly: Part Suspended, Suffragette: Severe Delays | |
 
 <p align="center"><img src="docs/latest.png" width="90%"></p>
 <!-- LATEST:END -->

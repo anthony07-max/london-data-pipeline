@@ -911,3 +911,22 @@ snapshot_at,line_id,line_name,mode,status_severity,status,reason
 2026-12-02T02:21:00Z,waterloo-city,Waterloo & City,tube,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.
 2026-12-02T02:21:00Z,weaver,Weaver,overground,20,Service Closed,Weaver Line: Service will resume later this morning.
 2026-12-02T02:21:00Z,windrush,Windrush,overground,20,Service Closed,Windrush Line: Service will resume later this morning.
+2026-12-03T07:12:00Z,bakerloo,Bakerloo,tube,10,Good Service,
+2026-12-03T07:12:00Z,central,Central,tube,10,Good Service,
+2026-12-03T07:12:00Z,circle,Circle,tube,10,Good Service,
+2026-12-03T07:12:00Z,district,District,tube,10,Good Service,
+2026-12-03T07:12:00Z,dlr,DLR,dlr,10,Good Service,
+2026-12-03T07:12:00Z,elizabeth,Elizabeth line,elizabeth-line,3,Part Suspended,No service between Whitechapel and Stratford while we fix a track fault at Stratford. SEVERE DELAYS between Stratford and Shenfield. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Underground.
+2026-12-03T07:12:00Z,hammersmith-city,Hammersmith & City,tube,10,Good Service,
+2026-12-03T07:12:00Z,jubilee,Jubilee,tube,9,Minor Delays,Jubilee Line: Minor delays due to train cancellations.
+2026-12-03T07:12:00Z,liberty,Liberty,overground,10,Good Service,
+2026-12-03T07:12:00Z,lioness,Lioness,overground,10,Good Service,
+2026-12-03T07:12:00Z,metropolitan,Metropolitan,tube,10,Good Service,
+2026-12-03T07:12:00Z,mildmay,Mildmay,overground,10,Good Service,
+2026-12-03T07:12:00Z,northern,Northern,tube,9,Minor Delays,Northern Line: Minor delays between Camden Town and Kennington via Charing Cross while we fix a points failure at Kennington. GOOD SERVICE on the rest of the line.
+2026-12-03T07:12:00Z,piccadilly,Piccadilly,tube,3,Part Suspended,"Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS Between Acton Town and Rayners Lane/Heathrow Airport and MINOR DELAYS on the rest of the line while we fix a points failure at Cockfosters. Tickets are being accepted on London Buses, Elizabeth line and South Western Railway services."
+2026-12-03T07:12:00Z,suffragette,Suffragette,overground,6,Severe Delays,Suffragette Line: Severe delays following a late finish of engineering work. London Underground are accepting tickets via any reasonable route.
+2026-12-03T07:12:00Z,victoria,Victoria,tube,10,Good Service,
+2026-12-03T07:12:00Z,waterloo-city,Waterloo & City,tube,10,Good Service,
+2026-12-03T07:12:00Z,weaver,Weaver,overground,10,Good Service,
+2026-12-03T07:12:00Z,windrush,Windrush,overground,10,Good Service,
