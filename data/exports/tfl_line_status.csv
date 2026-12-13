@@ -1082,3 +1082,22 @@ snapshot_at,line_id,line_name,mode,status_severity,status,reason
 2026-12-12T22:06:00Z,waterloo-city,Waterloo & City,tube,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
 2026-12-12T22:06:00Z,weaver,Weaver,overground,10,Good Service,
 2026-12-12T22:06:00Z,windrush,Windrush,overground,10,Good Service,
+2026-12-13T21:29:00Z,bakerloo,Bakerloo,tube,6,Severe Delays,"Bakerloo Line: Severe delays due to an earlier person ill on a train at Marylebone and due to train cancellations. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway and Thameslink via any reasonable route."
+2026-12-13T21:29:00Z,central,Central,tube,5,Part Closure,"CENTRAL LINE: Sunday 13 December, from 0530, no service between White City and Ealing Broadway / Northolt. Replacement buses operate."
+2026-12-13T21:29:00Z,circle,Circle,tube,10,Good Service,
+2026-12-13T21:29:00Z,district,District,tube,10,Good Service,
+2026-12-13T21:29:00Z,dlr,DLR,dlr,10,Good Service,
+2026-12-13T21:29:00Z,elizabeth,Elizabeth line,elizabeth-line,7,Reduced Service,"ELIZABETH LINE: Sunday 13 December, a reduced service operates between Paddington and Heathrow Terminal 4 / Maidenhead. Two trains an hour serve Heathrow Terminal 4, West Drayton, Langley, Slough, Burnham and Maidenhead. Four trains an hour serve Heathrow Terminals 2 and 3. Six trains an hour serve Ealing Broadway, Southall and Hayes & Harlington. Acton Main Line, Hanwell and West Ealing stations are CLOSED."
+2026-12-13T21:29:00Z,hammersmith-city,Hammersmith & City,tube,10,Good Service,
+2026-12-13T21:29:00Z,jubilee,Jubilee,tube,6,Severe Delays,"Jubilee Line: Severe delays due to earlier signal failure at Bond Street. London Buses, London Overground, DLR, Elizabeth Line, C2C, Southeastern and Thameslink accepting tickets via any reasonable route."
+2026-12-13T21:29:00Z,liberty,Liberty,overground,10,Good Service,
+2026-12-13T21:29:00Z,lioness,Lioness,overground,10,Good Service,
+2026-12-13T21:29:00Z,metropolitan,Metropolitan,tube,9,Minor Delays,Metropolitan Line: Minor delays between Rickmansworth and Amersham due to train cancellations. The next southbound train from Amersham will be at 21:48. GOOD SERVICE on the rest of the line.
+2026-12-13T21:29:00Z,mildmay,Mildmay,overground,10,Good Service,
+2026-12-13T21:29:00Z,northern,Northern,tube,10,Good Service,
+2026-12-13T21:29:00Z,piccadilly,Piccadilly,tube,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.
+2026-12-13T21:29:00Z,suffragette,Suffragette,overground,10,Good Service,
+2026-12-13T21:29:00Z,victoria,Victoria,tube,10,Good Service,
+2026-12-13T21:29:00Z,waterloo-city,Waterloo & City,tube,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+2026-12-13T21:29:00Z,weaver,Weaver,overground,10,Good Service,
+2026-12-13T21:29:00Z,windrush,Windrush,overground,10,Good Service,

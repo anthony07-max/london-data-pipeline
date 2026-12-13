@@ -11,18 +11,18 @@
 The section below is rewritten by the pipeline on every run. Times are UTC.
 
 <!-- LATEST:START -->
-_Last updated by the pipeline: **2026-12-12 22:06 UTC** · 57 runs · 3,296 half-hours of carbon data since 05 Oct 2026, 1,655 hours of air quality, 57 TfL snapshots_
+_Last updated by the pipeline: **2026-12-13 21:29 UTC** · 58 runs · 3,342 half-hours of carbon data since 05 Oct 2026, 1,678 hours of air quality, 58 TfL snapshots_
 
 | Measure | Latest | Last 7 days |
 |---|---|---|
-| Grid carbon intensity, London (gCO2/kWh) | **128** (moderate, 12 Dec 21:30 UTC) | mean 232.3 |
-| Cleanest / dirtiest half-hour | | 45 (Thu 10 Dec 04:30) / 334 (Sun 06 Dec 05:00) |
-| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 21:00 / 07:00 |
-| Wind / gas share of generation | | 20.4% / 51.8% |
-| NO2, central London (µg/m3) | 20.5 (12 Dec 22:00 UTC) | mean 38.1 |
-| PM2.5, central London (µg/m3) | 5.2 | mean 12.9 |
-| TfL lines with Good Service | 10 of 19 (12 Dec 22:06 UTC) | |
-| TfL disruptions at last snapshot | Bakerloo: Minor Delays, Central: Severe Delays, Circle: Minor Delays, District: Severe Delays, Hammersmith & City: Minor Delays, Mildmay: Reduced Service, Piccadilly: Part Suspended, Suffragette: Suspended, Waterloo & City: Planned Closure | |
+| Grid carbon intensity, London (gCO2/kWh) | **208** (high, 13 Dec 20:30 UTC) | mean 210.8 |
+| Cleanest / dirtiest half-hour | | 45 (Thu 10 Dec 04:30) / 323 (Mon 07 Dec 04:00) |
+| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 03:00 / 17:00 |
+| Wind / gas share of generation | | 25.7% / 45.9% |
+| NO2, central London (µg/m3) | 52.1 (13 Dec 21:00 UTC) | mean 34.5 |
+| PM2.5, central London (µg/m3) | 12.5 | mean 11.0 |
+| TfL lines with Good Service | 12 of 19 (13 Dec 21:29 UTC) | |
+| TfL disruptions at last snapshot | Bakerloo: Severe Delays, Central: Part Closure, Elizabeth line: Reduced Service, Jubilee: Severe Delays, Metropolitan: Minor Delays, Piccadilly: Part Suspended, Waterloo & City: Planned Closure | |
 
 <p align="center"><img src="docs/latest.png" width="90%"></p>
 <!-- LATEST:END -->
