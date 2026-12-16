@@ -11,18 +11,18 @@
 The section below is rewritten by the pipeline on every run. Times are UTC.
 
 <!-- LATEST:START -->
-_Last updated by the pipeline: **2026-12-16 02:18 UTC** · 60 runs · 3,448 half-hours of carbon data since 05 Oct 2026, 1,731 hours of air quality, 60 TfL snapshots_
+_Last updated by the pipeline: **2026-12-16 17:12 UTC** · 61 runs · 3,478 half-hours of carbon data since 05 Oct 2026, 1,746 hours of air quality, 61 TfL snapshots_
 
 | Measure | Latest | Last 7 days |
 |---|---|---|
-| Grid carbon intensity, London (gCO2/kWh) | **114** (moderate, 16 Dec 01:30 UTC) | mean 170.9 |
+| Grid carbon intensity, London (gCO2/kWh) | **209** (high, 16 Dec 16:30 UTC) | mean 167.8 |
 | Cleanest / dirtiest half-hour | | 45 (Thu 10 Dec 04:30) / 263 (Wed 09 Dec 17:30) |
 | Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 04:00 / 17:00 |
-| Wind / gas share of generation | | 34.8% / 33.8% |
-| NO2, central London (µg/m3) | 7.2 (16 Dec 02:00 UTC) | mean 26.3 |
-| PM2.5, central London (µg/m3) | 4.3 | mean 6.4 |
-| TfL lines with Good Service | 0 of 19 (16 Dec 02:18 UTC) | |
-| TfL disruptions at last snapshot | Bakerloo: Service Closed, Central: Service Closed, Circle: Service Closed, District: Service Closed, DLR: Service Closed, Elizabeth line: Service Closed, Hammersmith & City: Service Closed, Jubilee: Service Closed, Liberty: Service Closed, Lioness: Service Closed, Metropolitan: Service Closed, Mildmay: Service Closed, Northern: Service Closed, Piccadilly: Service Closed, Suffragette: Service Closed, Victoria: Service Closed, Waterloo & City: Service Closed, Weaver: Service Closed, Windrush: Service Closed | |
+| Wind / gas share of generation | | 34.8% / 32.1% |
+| NO2, central London (µg/m3) | 24.3 (16 Dec 17:00 UTC) | mean 25.6 |
+| PM2.5, central London (µg/m3) | 5.5 | mean 6.5 |
+| TfL lines with Good Service | 15 of 19 (16 Dec 17:12 UTC) | |
+| TfL disruptions at last snapshot | Bakerloo: Minor Delays, Central: Minor Delays, Victoria: Minor Delays, Windrush: Minor Delays | |
 
 <p align="center"><img src="docs/latest.png" width="90%"></p>
 <!-- LATEST:END -->
