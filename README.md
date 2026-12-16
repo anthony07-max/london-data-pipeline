@@ -11,17 +11,17 @@
 The section below is rewritten by the pipeline on every run. Times are UTC.
 
 <!-- LATEST:START -->
-_Last updated by the pipeline: **2026-12-15 01:35 UTC** · 59 runs · 3,398 half-hours of carbon data since 05 Oct 2026, 1,706 hours of air quality, 59 TfL snapshots_
+_Last updated by the pipeline: **2026-12-16 02:18 UTC** · 60 runs · 3,448 half-hours of carbon data since 05 Oct 2026, 1,731 hours of air quality, 60 TfL snapshots_
 
 | Measure | Latest | Last 7 days |
 |---|---|---|
-| Grid carbon intensity, London (gCO2/kWh) | **112** (moderate, 15 Dec 00:30 UTC) | mean 187.3 |
-| Cleanest / dirtiest half-hour | | 45 (Thu 10 Dec 04:30) / 323 (Tue 08 Dec 03:30) |
-| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 00:00 / 16:00 |
-| Wind / gas share of generation | | 31.1% / 39.4% |
-| NO2, central London (µg/m3) | 0.0 (15 Dec 01:00 UTC) | mean 26.5 |
-| PM2.5, central London (µg/m3) | 0.0 | mean 7.7 |
-| TfL lines with Good Service | 0 of 19 (15 Dec 01:35 UTC) | |
+| Grid carbon intensity, London (gCO2/kWh) | **114** (moderate, 16 Dec 01:30 UTC) | mean 170.9 |
+| Cleanest / dirtiest half-hour | | 45 (Thu 10 Dec 04:30) / 263 (Wed 09 Dec 17:30) |
+| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 04:00 / 17:00 |
+| Wind / gas share of generation | | 34.8% / 33.8% |
+| NO2, central London (µg/m3) | 7.2 (16 Dec 02:00 UTC) | mean 26.3 |
+| PM2.5, central London (µg/m3) | 4.3 | mean 6.4 |
+| TfL lines with Good Service | 0 of 19 (16 Dec 02:18 UTC) | |
 | TfL disruptions at last snapshot | Bakerloo: Service Closed, Central: Service Closed, Circle: Service Closed, District: Service Closed, DLR: Service Closed, Elizabeth line: Service Closed, Hammersmith & City: Service Closed, Jubilee: Service Closed, Liberty: Service Closed, Lioness: Service Closed, Metropolitan: Service Closed, Mildmay: Service Closed, Northern: Service Closed, Piccadilly: Service Closed, Suffragette: Service Closed, Victoria: Service Closed, Waterloo & City: Service Closed, Weaver: Service Closed, Windrush: Service Closed | |
 
 <p align="center"><img src="docs/latest.png" width="90%"></p>
