@@ -1177,3 +1177,22 @@ snapshot_at,line_id,line_name,mode,status_severity,status,reason
 2026-12-17T12:59:00Z,waterloo-city,Waterloo & City,tube,10,Good Service,
 2026-12-17T12:59:00Z,weaver,Weaver,overground,10,Good Service,
 2026-12-17T12:59:00Z,windrush,Windrush,overground,10,Good Service,
+2026-12-18T12:41:00Z,bakerloo,Bakerloo,tube,9,Minor Delays,Bakerloo Line: Minor delays due to train cancellations.
+2026-12-18T12:41:00Z,central,Central,tube,9,Minor Delays,Central Line: Minor delays due to train cancellations.
+2026-12-18T12:41:00Z,circle,Circle,tube,6,Severe Delays,"Circle Line: Severe delays due to an earlier track inspection at Aldgate. Tickets are being accepted on London Buses, Mildmay Line, DLR, Elizabeth line, C2C and Southwestern railway via any reasonable route."
+2026-12-18T12:41:00Z,district,District,tube,9,Minor Delays,District Line: Minor delays due to an earlier track inspection at Aldgate.
+2026-12-18T12:41:00Z,dlr,DLR,dlr,10,Good Service,
+2026-12-18T12:41:00Z,elizabeth,Elizabeth line,elizabeth-line,10,Good Service,
+2026-12-18T12:41:00Z,hammersmith-city,Hammersmith & City,tube,6,Severe Delays,"Hammersmith and City Line: Severe delays due to an earlier track inspection at Aldgate. Tickets are being accepted on London Buses, London Buses, Mildmay line, DLR, Elizabeth line, C2C and Southwestern railway via any reasonable route."
+2026-12-18T12:41:00Z,jubilee,Jubilee,tube,10,Good Service,
+2026-12-18T12:41:00Z,liberty,Liberty,overground,10,Good Service,
+2026-12-18T12:41:00Z,lioness,Lioness,overground,10,Good Service,
+2026-12-18T12:41:00Z,metropolitan,Metropolitan,tube,9,Minor Delays,"Metropolitan Line: Minor delays between Rickmansworth and Chesham / Amersham southbound only, while we fix a signalling fault at Chorleywood. GOOD SERVICE on the rest of the line."
+2026-12-18T12:41:00Z,mildmay,Mildmay,overground,10,Good Service,
+2026-12-18T12:41:00Z,northern,Northern,tube,10,Good Service,
+2026-12-18T12:41:00Z,piccadilly,Piccadilly,tube,10,Good Service,
+2026-12-18T12:41:00Z,suffragette,Suffragette,overground,10,Good Service,
+2026-12-18T12:41:00Z,victoria,Victoria,tube,10,Good Service,
+2026-12-18T12:41:00Z,waterloo-city,Waterloo & City,tube,10,Good Service,
+2026-12-18T12:41:00Z,weaver,Weaver,overground,10,Good Service,
+2026-12-18T12:41:00Z,windrush,Windrush,overground,10,Good Service,
