@@ -1215,3 +1215,22 @@ snapshot_at,line_id,line_name,mode,status_severity,status,reason
 2026-12-19T12:00:00Z,waterloo-city,Waterloo & City,tube,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
 2026-12-19T12:00:00Z,weaver,Weaver,overground,10,Good Service,
 2026-12-19T12:00:00Z,windrush,Windrush,overground,10,Good Service,
+2026-12-20T12:10:00Z,bakerloo,Bakerloo,tube,10,Good Service,
+2026-12-20T12:10:00Z,central,Central,tube,10,Good Service,
+2026-12-20T12:10:00Z,circle,Circle,tube,10,Good Service,
+2026-12-20T12:10:00Z,district,District,tube,9,Minor Delays,District Line: Minor delays between Earl's Court and Kensington (Olympia) due to a train being damaged by vandalism. GOOD SERVICE on the rest of the line.
+2026-12-20T12:10:00Z,dlr,DLR,dlr,10,Good Service,
+2026-12-20T12:10:00Z,elizabeth,Elizabeth line,elizabeth-line,10,Good Service,
+2026-12-20T12:10:00Z,hammersmith-city,Hammersmith & City,tube,10,Good Service,
+2026-12-20T12:10:00Z,jubilee,Jubilee,tube,10,Good Service,
+2026-12-20T12:10:00Z,liberty,Liberty,overground,10,Good Service,
+2026-12-20T12:10:00Z,lioness,Lioness,overground,10,Good Service,
+2026-12-20T12:10:00Z,metropolitan,Metropolitan,tube,10,Good Service,
+2026-12-20T12:10:00Z,mildmay,Mildmay,overground,10,Good Service,
+2026-12-20T12:10:00Z,northern,Northern,tube,10,Good Service,
+2026-12-20T12:10:00Z,piccadilly,Piccadilly,tube,10,Good Service,
+2026-12-20T12:10:00Z,suffragette,Suffragette,overground,10,Good Service,
+2026-12-20T12:10:00Z,victoria,Victoria,tube,10,Good Service,
+2026-12-20T12:10:00Z,waterloo-city,Waterloo & City,tube,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+2026-12-20T12:10:00Z,weaver,Weaver,overground,10,Good Service,
+2026-12-20T12:10:00Z,windrush,Windrush,overground,10,Good Service,
