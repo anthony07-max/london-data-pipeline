@@ -11,18 +11,18 @@
 The section below is rewritten by the pipeline on every run. Times are UTC.
 
 <!-- LATEST:START -->
-_Last updated by the pipeline: **2026-12-23 13:45 UTC** · 68 runs · 3,697 half-hours of carbon data since 05 Oct 2026, 1,910 hours of air quality, 68 TfL snapshots_
+_Last updated by the pipeline: **2026-12-24 13:49 UTC** · 69 runs · 3,745 half-hours of carbon data since 05 Oct 2026, 1,934 hours of air quality, 69 TfL snapshots_
 
 | Measure | Latest | Last 7 days |
 |---|---|---|
-| Grid carbon intensity, London (gCO2/kWh) | **112** (moderate, 23 Dec 12:30 UTC) | mean 157.5 |
-| Cleanest / dirtiest half-hour | | 57 (Tue 22 Dec 03:30) / 250 (Tue 22 Dec 19:30) |
-| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 03:00 / 19:00 |
-| Wind / gas share of generation | | 36.6% / 33.8% |
-| NO2, central London (µg/m3) | 19.0 (23 Dec 13:00 UTC) | mean 23.4 |
-| PM2.5, central London (µg/m3) | 7.3 | mean 5.3 |
-| TfL lines with Good Service | 18 of 19 (23 Dec 13:44 UTC) | |
-| TfL disruptions at last snapshot | Hammersmith & City: Minor Delays | |
+| Grid carbon intensity, London (gCO2/kWh) | **67** (low, 24 Dec 12:30 UTC) | mean 136.6 |
+| Cleanest / dirtiest half-hour | | 46 (Thu 24 Dec 06:30) / 250 (Tue 22 Dec 19:30) |
+| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 04:00 / 17:00 |
+| Wind / gas share of generation | | 40.6% / 28.9% |
+| NO2, central London (µg/m3) | 19.8 (24 Dec 13:00 UTC) | mean 21.9 |
+| PM2.5, central London (µg/m3) | 4.9 | mean 5.4 |
+| TfL lines with Good Service | 14 of 19 (24 Dec 13:49 UTC) | |
+| TfL disruptions at last snapshot | Central: Minor Delays, District: Part Closure, Mildmay: Part Suspended, Piccadilly: Part Closure, Waterloo & City: Severe Delays | |
 
 <p align="center"><img src="docs/latest.png" width="90%"></p>
 <!-- LATEST:END -->
