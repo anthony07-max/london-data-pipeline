@@ -11,18 +11,18 @@
 The section below is rewritten by the pipeline on every run. Times are UTC.
 
 <!-- LATEST:START -->
-_Last updated by the pipeline: **2026-12-25 13:42 UTC** · 70 runs · 3,793 half-hours of carbon data since 05 Oct 2026, 1,958 hours of air quality, 70 TfL snapshots_
+_Last updated by the pipeline: **2026-12-26 12:58 UTC** · 71 runs · 3,839 half-hours of carbon data since 05 Oct 2026, 1,981 hours of air quality, 71 TfL snapshots_
 
 | Measure | Latest | Last 7 days |
 |---|---|---|
-| Grid carbon intensity, London (gCO2/kWh) | **86** (low, 25 Dec 12:30 UTC) | mean 121.0 |
-| Cleanest / dirtiest half-hour | | 46 (Thu 24 Dec 06:30) / 250 (Tue 22 Dec 19:30) |
-| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 04:00 / 17:00 |
-| Wind / gas share of generation | | 41.0% / 24.4% |
-| NO2, central London (µg/m3) | 18.3 (25 Dec 13:00 UTC) | mean 22.3 |
-| PM2.5, central London (µg/m3) | 3.7 | mean 5.6 |
-| TfL lines with Good Service | 0 of 19 (25 Dec 13:42 UTC) | |
-| TfL disruptions at last snapshot | Bakerloo: Planned Closure, Central: Planned Closure, Circle: Planned Closure, District: Planned Closure, DLR: Planned Closure, Elizabeth line: Planned Closure, Hammersmith & City: Planned Closure, Jubilee: Planned Closure, Liberty: Planned Closure, Lioness: Planned Closure, Metropolitan: Planned Closure, Mildmay: Planned Closure, Northern: Planned Closure, Piccadilly: Planned Closure, Suffragette: Planned Closure, Victoria: Planned Closure, Waterloo & City: Planned Closure, Weaver: Planned Closure, Windrush: Planned Closure | |
+| Grid carbon intensity, London (gCO2/kWh) | **39** (low, 26 Dec 11:30 UTC) | mean 100.5 |
+| Cleanest / dirtiest half-hour | | 24 (Sat 26 Dec 08:00) / 250 (Tue 22 Dec 19:30) |
+| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 04:00 / 16:00 |
+| Wind / gas share of generation | | 43.5% / 19.3% |
+| NO2, central London (µg/m3) | 9.2 (26 Dec 12:00 UTC) | mean 21.9 |
+| PM2.5, central London (µg/m3) | 5.2 | mean 5.7 |
+| TfL lines with Good Service | 7 of 19 (26 Dec 12:58 UTC) | |
+| TfL disruptions at last snapshot | Central: Part Closure, District: Part Closure, Elizabeth line: Planned Closure, Hammersmith & City: Part Closure, Liberty: Planned Closure, Lioness: Planned Closure, Mildmay: Part Closure, Piccadilly: Part Closure, Suffragette: Planned Closure, Waterloo & City: Planned Closure, Weaver: Planned Closure, Windrush: Part Closure | |
 
 <p align="center"><img src="docs/latest.png" width="90%"></p>
 <!-- LATEST:END -->
