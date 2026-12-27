@@ -11,18 +11,18 @@
 The section below is rewritten by the pipeline on every run. Times are UTC.
 
 <!-- LATEST:START -->
-_Last updated by the pipeline: **2026-12-26 12:58 UTC** · 71 runs · 3,839 half-hours of carbon data since 05 Oct 2026, 1,981 hours of air quality, 71 TfL snapshots_
+_Last updated by the pipeline: **2026-12-27 13:12 UTC** · 72 runs · 3,889 half-hours of carbon data since 05 Oct 2026, 2,006 hours of air quality, 72 TfL snapshots_
 
 | Measure | Latest | Last 7 days |
 |---|---|---|
-| Grid carbon intensity, London (gCO2/kWh) | **39** (low, 26 Dec 11:30 UTC) | mean 100.5 |
+| Grid carbon intensity, London (gCO2/kWh) | **54** (low, 27 Dec 12:30 UTC) | mean 91.6 |
 | Cleanest / dirtiest half-hour | | 24 (Sat 26 Dec 08:00) / 250 (Tue 22 Dec 19:30) |
-| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 04:00 / 16:00 |
-| Wind / gas share of generation | | 43.5% / 19.3% |
-| NO2, central London (µg/m3) | 9.2 (26 Dec 12:00 UTC) | mean 21.9 |
-| PM2.5, central London (µg/m3) | 5.2 | mean 5.7 |
-| TfL lines with Good Service | 7 of 19 (26 Dec 12:58 UTC) | |
-| TfL disruptions at last snapshot | Central: Part Closure, District: Part Closure, Elizabeth line: Planned Closure, Hammersmith & City: Part Closure, Liberty: Planned Closure, Lioness: Planned Closure, Mildmay: Part Closure, Piccadilly: Part Closure, Suffragette: Planned Closure, Waterloo & City: Planned Closure, Weaver: Planned Closure, Windrush: Part Closure | |
+| Lowest-carbon / highest-carbon hour of day (UTC, 7-day average) | | 04:00 / 17:00 |
+| Wind / gas share of generation | | 46.2% / 17.6% |
+| NO2, central London (µg/m3) | 18.1 (27 Dec 13:00 UTC) | mean 20.8 |
+| PM2.5, central London (µg/m3) | 4.1 | mean 5.6 |
+| TfL lines with Good Service | 10 of 19 (27 Dec 13:12 UTC) | |
+| TfL disruptions at last snapshot | District: Part Closure, Elizabeth line: Part Closure, Hammersmith & City: Part Closure, Metropolitan: Minor Delays, Piccadilly: Part Closure, Suffragette: Part Closure, Victoria: Minor Delays, Waterloo & City: Planned Closure, Windrush: Part Closure | |
 
 <p align="center"><img src="docs/latest.png" width="90%"></p>
 <!-- LATEST:END -->
