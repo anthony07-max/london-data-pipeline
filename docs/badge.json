@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "London grid now",
-  "message": "54 gCO2/kWh (low)",
-  "color": "green"
+  "message": "100 gCO2/kWh (moderate)",
+  "color": "yellow"
 }
